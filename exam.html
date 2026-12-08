@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mock Exam: Politics & Economics</title>
+<meta name="claude:search" content="A mock exam for an introductory politics and economics course in Arabic with English notes: multiple-choice, true-or-false and written questions on political science, political economy, theories of the state, constitutions and the three branches of government. Multiple-choice and true-or-false questions mark themselves; every written question has a model answer to reveal. Styled like a printed exam paper with highlighted model answers.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=Readex+Pro:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: exam-day coach; the paper first, the answers one tap away.
+   IDEA: a printed exam paper with a marker's answer key folded under each question.
+   PICTURE: the live paper itself: section tabs, running score, likelihood stars.
+   COLOUR and TYPE: same booklet palette as the guide: white, maroon #7b1e2c, teal #0f6b6b, highlighter #ffe14d.
+   LAYOUT: maroon cover, sticky section links, MCQ, true/false, written with reveal, score bar. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121014);--ink:light-dark(#15161b,#ecebef);--mute:light-dark(#5a5d68,#a8a6b2);--m:light-dark(#7b1e2c,#e2798a);--mbg:light-dark(#7b1e2c,#3a1018);--t:light-dark(#0f6b6b,#5cc7c2);--tbg:light-dark(#eaf5f4,#0f2524);--line:light-dark(#e4e1e6,#2c2830);--card:light-dark(#faf8f9,#1b181e);--hl:light-dark(#ffe14d,#6e5d00)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Readex Pro","IBM Plex Sans Arabic",sans-serif;line-height:1.2;text-wrap:balance;margin:0 0 .4em}
+h2{font-size:clamp(26px,3.4vw,36px);color:var(--m)}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.in{max-width:1000px;margin:0 auto}
+mark{background:linear-gradient(transparent 45%,var(--hl) 45%);color:inherit;padding:0 2px}
+.en{direction:ltr;unicode-bidi:isolate;display:block;text-align:left;font-size:15px;color:var(--mute);font-family:"Readex Pro",system-ui,sans-serif}
+.cover{background:var(--mbg);color:#fff}.cover h1{font-size:clamp(32px,5vw,50px);color:#fff}
+.cover a{color:#ffe14d}
+.legend{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.legend span{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 14px;font-size:15px}
+nav.scroll{display:flex;gap:6px;padding:10px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg);white-space:nowrap;overflow-x:auto}
+nav.scroll a{flex:none;color:var(--ink);text-decoration:none;padding:8px 14px;border-radius:999px;font-size:15px;border:1px solid var(--line)}
+nav.scroll a:hover,nav.scroll a:focus-visible{border-color:var(--m);color:var(--m)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
+section+section{border-top:1px solid var(--line)}section:nth-of-type(even){background:var(--card)}
+.list{display:grid;gap:14px}
+.qq{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--bg)}
+.qq p{margin:0 0 8px;font-weight:600}
+.star{color:#c99a00;font-size:14px;margin-inline-start:6px;white-space:nowrap}
+.opts{display:grid;gap:8px}.tf{grid-template-columns:1fr 1fr}
+.opts button{font:inherit;font-size:16px;text-align:start;min-height:44px;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.opts button:focus-visible,.btn:focus-visible,summary:focus-visible{outline:3px solid var(--t);outline-offset:2px}
+.opts button.ok{background:#d8f3e6;border-color:#1f8a57;color:#0b3d25}.opts button.no{background:#fbe0e3;border-color:#b3263a;color:#5a0f1a}
+.why{display:none;margin-top:8px;font-size:15px;color:var(--t)}.qq.ans .why{display:block}
+details.w{border:1px solid var(--line);border-radius:12px;background:var(--bg);overflow:hidden}
+details.w summary{cursor:pointer;list-style:none;padding:14px 16px;font-weight:600;min-height:44px}
+details.w summary::-webkit-details-marker{display:none}
+details.w summary .tag{display:inline-block;margin-inline-start:8px;font:500 13px "Readex Pro",sans-serif;color:var(--t);border:1px solid var(--t);border-radius:999px;padding:0 10px}
+details.w[open] summary{border-bottom:1px dashed var(--line);background:var(--tbg)}
+.ans{padding:12px 16px 16px}.ans ol,.ans ul{padding-inline-start:1.3em;margin:.3em 0}
+table{border-collapse:collapse;width:100%;margin:8px 0;font-size:15px}th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:start;vertical-align:top}th{color:var(--m);font-family:"Readex Pro",sans-serif}
+.score{position:sticky;bottom:12px;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--mbg);color:#fff;border-radius:12px;padding:10px 16px;margin-top:16px;font-weight:600;z-index:4}
+.btn{font:inherit;min-height:44px;padding:0 16px;border-radius:10px;border:0;background:#ffe14d;color:#2a1a00;font-weight:700;cursor:pointer}
+.tip{background:var(--tbg);border-inline-start:4px solid var(--t);border-radius:8px;padding:12px 16px;margin:12px 0}
+footer{padding:24px max(5vw,16px);color:var(--mute);font-size:14px}
+@media(max-width:600px){table{font-size:13px}.tf{grid-template-columns:1fr}}
+html{scroll-padding-top:72px}
+</style></head>
+<body>
+<header class="band cover"><div class="in">
+<h1>الامتحان التجريبي — أكثر الأسئلة توقعاً</h1>
+<p>Mock exam built from your 8 lessons. Multiple-choice and true/false questions mark themselves. Written questions: answer in your head or on paper first, then tap to see the model answer. <a href="./">← Back to the study guide</a></p>
+<div class="legend"><span>★★★ almost certain</span><span>★★ very likely</span><span>★ possible</span><span>30 اختيار من متعدد</span><span>15 صح أو خطأ</span><span>26 سؤال كتابي</span></div>
+</div></header>
+<nav class="scroll" aria-label="Sections"><a href="#mcq">اختيار من متعدد</a><a href="#tf">صح أو خطأ</a><a href="#wr">أسئلة كتابية</a><a href="#plan">How to use this</a></nav>
+
+<main>
+<section class="band" id="mcq"><div class="in">
+<h2>أولاً: اختر الإجابة الصحيحة</h2>
+<div class="list" id="mq"></div>
+</div></section>
+
+<section class="band" id="tf"><div class="in">
+<h2>ثانياً: ضع صح أو خطأ</h2>
+<p class="en">For every "false" one, the explanation gives the correct version. Examiners often ask you to correct it.</p>
+<div class="list" id="tq"></div>
+<div class="score"><span id="sc">0 / 0</span><button class="btn" id="rs" type="button">Reset</button></div>
+</div></section>
+
+<section class="band" id="wr"><div class="in">
+<h2>ثالثاً: أسئلة كتابية (مع الإجابة النموذجية)</h2>
+<div class="tip"><b>How to score full marks:</b> <span class="en" style="display:inline">The rubric rewards "understanding of the core concepts". Start with the definition, then list the points numbered, then give an example or name the thinker. Use the exact terms in <mark>yellow</mark>.</span></div>
+<div class="list">
+
+<details class="w"><summary>1. صنّف تعريفات علم السياسة في أربع نظرات، وبيّن الفرق بين نظرة روبرت دال ونظرة ديفيد إيستون. <span class="star">★★★</span><span class="tag">Show answer</span></summary><div class="ans">
+<ol><li><b>علم الدولة:</b> يدرس الدولة والحكومة، علاقات الأفراد بالدولة، وعلاقة الدولة بغيرها.</li>
+<li><b>روبرت دال — علم القوة والسلطة:</b> لا يقتصر على الدولة بل يمتد لكل المؤسسات التي فيها علاقات قوة وسلطة: <mark>الأسرة، المدرسة، المصنع، البنك، الشركة</mark>.</li>
+<li><b>ديفيد إيستون:</b> يدرس الدولة والحكومة ويستبعد الأسرة والمدرسة والمصنع… <mark>إلا إذا لعبت دوراً سياسياً</mark> (في المجال العام).</li>
+<li><b>دراسة الصراع:</b> الاختلافات الإنسانية (العرقية، الطبقية، العقيدة، المصالح) وتسويتها.</li></ol>
+<b>الفرق:</b> دال يدرس كل مؤسسة فيها قوة دون شرط؛ إيستون يشترط أن تلعب دوراً سياسياً.</div></details>
+
+<details class="w"><summary>2. اذكر أربعة تعريفات لعلم السياسة. <span class="star">★★</span><span class="tag">Show answer</span></summary><div class="ans">
+<ol><li>دراسة الحكومة وعملية الممارسة السياسية والمؤسسات السياسية والسلوك السياسي.</li>
+<li>علم حكم الدول / فن حكم المجتمعات الإنسانية.</li>
+<li>ديفيد إيستون: <mark>التوزيع السلطوي الإلزامي للقيم في المجتمع</mark>.</li>
+<li>قاموس العلوم الاجتماعية/اليونسكو: <mark>دراسة الصراع وتسويته</mark> (الطبقي، العرقي، العقيدة، المصالح).</li></ol></div></details>
+
+<details class="w"><summary>3. عرّف علم السياسة حسب موقعه من المعرفة، ووضّح أين يقع بين أنواع العلوم. <span class="star">★★</span><span class="tag">Show answer</span></summary><div class="ans">
+<p><b>التعريف:</b> <mark>علم اجتماعي تجريبي</mark> يسعى لفهم الواقع السياسي في الدولة/المجتمع من خلال الفرضيات والأدوات والنظريات.</p>
+<ul><li>مصادر المعرفة: الحسية، الدينية، العلمية.</li>
+<li>العلوم: غير تجريبية (الرياضيات، المنطق) وتجريبية ← طبيعية (فيزياء، كيمياء) واجتماعية (سياسة، اقتصاد، تاريخ، جغرافيا، اجتماع).</li>
+<li>المنهج: <mark>فرضية ← أداة اختبار ← نظرية</mark>؛ الأدوات: المقابلة، الوثائق التاريخية، الاستبيان.</li>
+<li>الواقع السياسي: داخلياً (الحاكم والمحكوم وطبيعة العلاقة والسلوك) وخارجياً (علاقة الدولة بغيرها).</li></ul></div></details>
+
+<details class="w"><summary>4. تحدّث عن التطور التاريخي لعلم السياسة. <span class="star">★★</span><span class="tag">Show answer</span></summary><div class="ans">
+<ul><li><b>المرحلة الأولى (حتى الحرب العالمية الثانية):</b> سُمّي "<mark>العلوم السياسية</mark>": مجموعة العلوم التي تعالج الجوانب السياسية في العلوم الاجتماعية (تاريخ سياسي، اجتماع سياسي، اقتصاد سياسي، جغرافيا سياسية) — <mark>غير مستقل</mark>.</li>
+<li><b>المرحلة الثانية (بعد الحرب):</b> اجتماع علماء السياسة في <mark>اليونسكو 1948</mark> اعتمد تسمية "علم السياسة". أصبح <mark>مستقلاً استقلالاً جزئياً</mark>: له فرضياته وأدواته ونظرياته، لكنه يتبادل مع العلوم الأخرى فيما يسمى <mark>التخصيب</mark>.</li></ul></div></details>
+
+<details class="w"><summary>5. عدّد فروع علم السياسة التي حددها اجتماع اليونسكو 1948 مع ما يندرج تحت كل فرع. <span class="star">★★★</span><span class="tag">Show answer</span></summary><div class="ans">
+<ol><li><b>النظرية السياسية</b> / تاريخ الأفكار السياسية.</li>
+<li><b>المؤسسات السياسية:</b> الدستور، الحكومة المركزية، الحكومة الإقليمية والمحلية، الإدارة العامة، وظائف الحكومة الاقتصادية والاجتماعية، المؤسسات السياسية المقارنة.</li>
+<li><b>الأحزاب والفئات والرأي العام:</b> الأحزاب السياسية، الفئات أو الجمعيات، مشاركة المواطن في الحكومة والإدارة، الرأي العام.</li>
+<li><b>العلاقات الدولية:</b> السياسة الدولية، المنظمات الدولية، القانون الدولي.</li></ol></div></details>
+
+<details class="w"><summary>6. وضّح اتجاهات التأثير بين السياسة والاقتصاد مع الأمثلة. <span class="star">★★★</span><span class="tag">Show answer</span></summary><div class="ans">
+<ol><li><b>السياسة تؤثر في الاقتصاد:</b> كل القرارات الاقتصادية يتخذها سياسيون/مؤسسات سياسية — الاستيراد والتصدير، الضريبة، الطاقة وإدارة الموارد واستخراج الثروات.</li>
+<li><b>الاقتصاد يؤثر في السياسة:</b> قرار الحرب، <mark>المجمع العسكري الصناعي الأمريكي</mark> (سياسيون + عسكريون + شركات)، أثر مستوى الدخل والتنمية على الديمقراطية.</li>
+<li><b>تأثير متبادل:</b> التفاعل والتشابك بينهما أوجد فرعاً جديداً هو <mark>الاقتصاد السياسي</mark>.</li></ol>
+<p>(وفرق وحدة التحليل: السياسة = الحكم والسلطة والحاكم والمحكوم؛ الاقتصاد = المشكلة الاقتصادية والسوق والإنتاج والاستهلاك والاستثمار.)</p></div></details>
+
+<details class="w"><summary>7. وضّح الرؤى الأربع في تسمية واستخدام مصطلح الاقتصاد السياسي. <span class="star">★★★</span><span class="tag">Show answer</span></summary><div class="ans">
+<table><tr><th>الرؤية</th><th>المضمون</th></tr>
+<tr><td>أنطوان مونكرتيان (فرنسي، صاحب التسمية)</td><td>السياسة = الدولة، الاقتصاد = الثروة؛ الاقتصاد السياسي = السياسات التي تتبعها الدولة <mark>لزيادة ثروتها</mark>.</td></tr>
+<tr><td>بيتي (بريطاني)</td><td>السياسة = السلطة/القوة، الاقتصاد = <mark>عوامل الإنتاج</mark> (رأس المال، الأرض، العمل، الإدارة)؛ القوة داخل عوامل الإنتاج.</td></tr>
+<tr><td>الاشتراكية</td><td>السياسة = الدولة، الاقتصاد = الإشباع المتزايد للحاجات الجماعية؛ <mark>تؤمن بالمصطلح</mark> لأنها تؤمن بالدولة وتعزز دورها.</td></tr>
+<tr><td>الأنجلوساكسونية (الغربية)</td><td>تستخدم "<mark>الاقتصاد</mark>" بدل الاقتصاد السياسي لأنها تهتم بالفرد لا الدولة، وهروباً من مناقشة القضايا الاجتماعية والسياسية.</td></tr></table></div></details>
+
+<details class="w"><summary>8. اشرح تعريف الاقتصاد السياسي بأنه "علم التوفيق بين الغايات والوسائل" واذكر الانتقادات الموجهة له. <span class="star">★★★</span><span class="tag">Show answer</span></summary><div class="ans">
+<ul><li>الغايات = الحاجات (<mark>متزايدة غير محدودة</mark>)، الوسائل = الموارد (<mark>محدودة/نادرة</mark>).</li>
+<li><b>المشكلة الاقتصادية:</b> عدم قدرة الإنسان/الدولة على إشباع كل الحاجات في ظل ندرة الموارد.</li>
+<li><b>العلاج بعملية الاختيار:</b> (1) ترتيب الحاجات حسب الأهمية — <mark>الضروري قبل الكمالي</mark>. (2) عدم استنزاف الموارد: أقصى إشباع بأقل موارد. لذلك يسمى "<mark>علم الاختيار</mark>".</li></ul>
+<b>الانتقادات:</b><ol><li>يفترض أن الإنسان يتصرف دائماً وفق المنطق الاقتصادي (<mark>السلوك العقلاني</mark> للإنسان الاقتصادي).</li><li>يفترض <mark>حرية كاملة في الاختيار</mark>، والواقع فيه مؤثرات خارجية: تدخل السلطة (الدولة)، الدعاية والإعلان.</li></ol></div></details>
+
+<details class="w"><summary>9. اذكر الانتقادات الموجهة لتعريف الاقتصاد السياسي كعلم الثروة وكعلم المبادلة. <span class="star">★★</span><span class="tag">Show answer</span></summary><div class="ans">
+<p><b>علم الثروة</b> (يدرس كيف تتكون وتوزع وتستهلك الثروات): (1) لا يهتم إلا بالجانب المادي. (2) يجعله <mark>علماً للأشياء لا للأشخاص</mark>. (3) يضيّق المجال لأنه لا يدرس إلا الثروة.</p>
+<p><b>علم المبادلة</b> (سببها <mark>مبدأ التخصص</mark>): (1) يضيّق المجال. (2) يجزّئ نفس العمل إلى جزأين: اقتصادي وغير اقتصادي. (3) لا ينطبق على الأنظمة التي تختفي فيها المبادلات أو لا تكون حرة <mark>كالنظام الاشتراكي</mark>.</p></div></details>
+
+<details class="w"><summary>10. بماذا يختلف تعريف الاقتصاد السياسي كعلم يدرس ظواهر الإنتاج عن التعريفات الأخرى؟ <span class="star">★★</span><span class="tag">Show answer</span></summary><div class="ans">
+<p>الإنسان له حاجات ← يبذل جهداً (<mark>عملاً إنتاجياً</mark>) ← يطوّر النظم التي يعيش فيها ← إن عجز قد يغيرها <mark>بالثورة</mark>.</p>
+<b>يختلف في:</b> (أ) أنه <mark>قائم على الحركة والتطور</mark>. (ب) أنه <mark>أدخل ظاهرة الثورة</mark> في مجال البحث الاقتصادي.</div></details>
+
+<details class="w"><summary>11. ما طبيعة الاقتصاد السياسي؟ وما الفروق بين السياسة والاقتصاد؟ <span class="star">★★</span><span class="tag">Show answer</span></summary><div class="ans">
+<ol><li>تداخل وتفاعل وتأثير متبادل بين السياسة (الدولة) والاقتصاد (السوق).</li><li>لا يمكن الفصل بينهما.</li><li>ومع ذلك توجد فروق:</li></ol>
+<p><b>السياسة:</b> الدولة، الحاكم والمحكوم، الولاء، الإقليمية، الشرعية، الحدود. <b>الاقتصاد:</b> السوق، العرض والطلب، المنتج والمستهلك، العلاقات التعاقدية، الأسعار، التكامل الوظيفي.</p></div></details>
+
+<details class="w"><summary>12. عرّف الدولة واذكر عناصرها الأساسية. <span class="star">★★★</span><span class="tag">Show answer</span></summary><div class="ans">
+<p><b>الدولة:</b> كيان سياسي وقانوني يتمثل بمجموعة من الأفراد (الشعب) يقيمون على أرض جغرافية (الإقليم) ويخضعون لتنظيم سياسي وقانوني تفرضه سلطة (الحكومة) تتمتع بحق استخدام القوة (السيادة).</p>
+<p><b>العناصر:</b> <mark>الشعب، الإقليم، السلطة/الحكومة، السيادة</mark>.</p></div></details>
+
+<details class="w"><summary>13. قارن بين هوبز ولوك وروسو في نظرية العقد الاجتماعي، واذكر نقد النظرية. <span class="star">★★★</span><span class="tag">Show answer</span></summary><div class="ans">
+<p>ظهرت في القرنين 17 و18. الدولة <mark>من صنع الإنسان</mark> نشأت بإرادة الأفراد <mark>التعاقدية الرضائية</mark>؛ اتفقوا على إنهاء الحالة الطبيعية (القانون الطبيعي، العادات، الأعراف، الضمير) والانتقال إلى الدولة (السلطة، القانون الوضعي).</p>
+<table><tr><th>المفكر</th><th>الحالة الطبيعية</th><th>أطراف العقد</th></tr><tr><td>هوبز</td><td>شريرة</td><td>الأفراد</td></tr><tr><td>لوك</td><td>سلام لكنها غير عملية</td><td>الأفراد + الحاكم</td></tr><tr><td>روسو</td><td>سلام، تُركت استجابة لظروف قاهرة</td><td>الأفراد / الإرادة العامة</td></tr></table>
+<p><b>النقد:</b> نظرية وهمية خيالية، و<mark>الانتقاد يتعلق بالصفة التعاقدية لا الرضائية</mark>.</p></div></details>
+
+<details class="w"><summary>14. اشرح النظرية الماركسية في نشأة الدولة ومراحل التطور فيها. <span class="star">★★★</span><span class="tag">Show answer</span></summary><div class="ans">
+<ul><li>التاريخ البشري <mark>صراع دائم بين الطبقات</mark>، دافعه اقتصادي (امتلاك وسائل الإنتاج)؛ ينقسم المجتمع لطبقتين إحداهما تستغل الأخرى، ونتيجة الصراع تحدد مسار التطور.</li></ul>
+<table><tr><th>المرحلة</th><th>تملك</th><th>لا تملك</th></tr><tr><td>المشاعية</td><td colspan="2">لا ملكية خاصة، لا طبقات، لا صراع، لا دولة</td></tr><tr><td>الزراعية</td><td>المزارعين</td><td>العبيد</td></tr><tr><td>الإقطاع</td><td>الإقطاعيين</td><td>المزارعين</td></tr><tr><td>الصناعية</td><td>البرجوازية</td><td>البروليتاريا ← ثورة أممية</td></tr></table>
+<p>ثم <mark>الاشتراكية/ديكتاتورية البروليتاريا ← الشيوعية</mark>. الدولة = <mark>أداة قهر</mark> بيد الطبقة الرأسمالية لإخضاع الطبقات الأخرى؛ وفي الشيوعية يزول مبرر وجودها وتُستبدل بـ<mark>إدارة مشتركة</mark>.</p></div></details>
+
+<details class="w"><summary>15. اشرح النظرية الأنثروبولوجية (التطور التاريخي) وكيف تشكّلت عناصر الدولة وفقها. <span class="star">★★★</span><span class="tag">Show answer</span></summary><div class="ans">
+<p>الدولة وُجدت بالتفاعل بين عدة عوامل: الأسرة ← العشيرة ← القبيلة ← الدولة.</p>
+<ol><li><b>بيولوجية</b> (القرابة/الأسرة): تطورت الأسرة إلى عشيرة ثم قبيلة ← <mark>الشعب</mark>.</li>
+<li><b>اقتصادية</b> (من الرعوي إلى الزراعي): الاستقرار ← <mark>الإقليم</mark>.</li>
+<li><b>ثقافية</b> (السلطة الأبوية، التراتيبية، سلطة زعيم العشيرة) ← <mark>السلطة/الحكومة</mark>.</li>
+<li><b>عسكرية</b> (القبيلة الأقوى أخضعت غيرها) ← <mark>السيادة</mark>.</li></ol></div></details>
+
+<details class="w"><summary>16. اشرح النظرية الطبيعية (أرسطو) والنظرية الدينية في نشأة الدولة. <span class="star">★★</span><span class="tag">Show answer</span></summary><div class="ans">
+<p><b>الدينية (الثيوقراطية):</b> الدولة تحقيق لإرادة الخالق؛ الحكام اختيار إلهي، سلطتهم مقدسة وطاعتهم المطلقة واجبة — <mark>الحق الإلهي للملوك</mark>. وُجدت في الإمبراطوريات الشرقية القديمة، دولة الفراعنة، العصور الوسطى.</p>
+<p><b>الطبيعية (أرسطو):</b> الدولة <mark>تطور طبيعي حتمي</mark>؛ الإنسان <mark>كائن سياسي متحضر</mark>؛ الأسرة الخلية الأولى ("نظرية الأسرة")؛ السلطة الحاكمة ترجع إلى السلطة الأبوية؛ الإنسان يسعى للحياة السعيدة ولا يحقق هدفه الأسمى إلا في الدولة. الأسرة ← القبيلة ← القرية ← المدينة ← الدولة.</p></div></details>
+
+<details class="w"><summary>17. اشرح نظرية القوة ونقدها والرد على النقد. <span class="star">★★</span><span class="tag">Show answer</span></summary><div class="ans">
+<ul><li>الدولة تكونت بالقهر والقوة والغلبة: سيطرة القوي على الضعيف (القبائل القوية على الضعيفة).</li>
+<li><mark>ميكافيللي وهيجل ونيتشه</mark>: القوة خاصية طبيعية للدولة وفضيلة.</li>
+<li><b>النقد:</b> القوة وحدها لا تبرر أصل الدولة؛ القوة بدون حق مؤقتة، و<mark>القوة مع الحق أساس دائم</mark>.</li>
+<li><b>الرد:</b> القهر البدائي قد يتحول إلى إذعان المحكومين بسبب الخدمات والمعايير الأخلاقية والدينية — "حكمة المنتصر وحنكته ودهائه السياسي".</li></ul></div></details>
+
+<details class="w"><summary>18. فرّق بين: الشعب والسكان، الإقليم والوطن. <span class="star">★★★</span><span class="tag">Show answer</span></summary><div class="ans">
+<p><b>الشعب:</b> مواطنو الدولة حاملو جنسيتها، لهم <mark>حقوق سياسية ومدنية</mark>. <b>السكان:</b> كل المقيمين بغض النظر عن الجنسية؛ غير المواطن له <mark>حقوق مدنية فقط</mark>.</p>
+<p><b>الإقليم:</b> عنصر مادي (الأرض: اليابسة + المياه الإقليمية + الفضاء الإقليمي). <b>الوطن:</b> الأرض + عناصر معنوية (الارتباط الوجداني والمصلحي، شبكة الروابط بين الأفراد) ⇐ <mark>الوطن يضم الإقليم</mark>.</p></div></details>
+
+<details class="w"><summary>19. ما النظريتان في عناصر الأمة؟ وما حالات العلاقة بين الدولة والأمة؟ <span class="star">★★</span><span class="tag">Show answer</span></summary><div class="ans">
+<p><b>الألمانية:</b> جوانب مادية (العرق/السلالة، اللغة). <b>الفرنسية:</b> جوانب روحية/معنوية (أحداث تاريخية، مصالح مشتركة، روح وطنية).</p>
+<ol><li>الأمة = الدولة (الدولة القومية): ألمانيا، فرنسا.</li><li>دولة فيها أكثر من أمة: الاتحاد السوفيتي.</li><li>أمة مشتتة على أكثر من دولة: الأمة العربية.</li></ol></div></details>
+
+<details class="w"><summary>20. عرّف السيادة واذكر مظهريها ومفهوميها. <span class="star">★★★</span><span class="tag">Show answer</span></summary><div class="ans">
+<p><b>السيادة:</b> سلطة الدولة <mark>المطلقة في الداخل واستقلالها في الخارج</mark> (أعلى درجات السلطة).</p>
+<p><b>المظهران:</b> داخلي (تطبيق القانون على الإقليم والأفراد) وخارجي (الاستقلال عن أي سيطرة خارجية).</p>
+<p><b>المفهوم القانوني:</b> سلطة الحكومة <mark>مطلقة، مهيمنة، ملزمة، شاملة، دائمة</mark>. <b>المفهوم السياسي:</b> السيادة مقيدة بالحوادث والظروف، لا سيادة مطلقة فعلياً، والأساس القانوني لا يكفي دون <mark>قوة فعلية</mark>.</p></div></details>
+
+<details class="w"><summary>21. قارن بين الوظائف الأساسية ووظائف الخدمات، وبيّن موقف الفكر الفردي والاشتراكي من الخدمات. <span class="star">★★★</span><span class="tag">Show answer</span></summary><div class="ans">
+<table><tr><th>الأساسية</th><th>الخدمات</th></tr><tr><td>ضرورية لبقاء الدولة؛ تقوم بها الدولة بنفسها؛ <mark>لا تباين فكري</mark> (عدا الأناركية). تشمل: الحماية، الأمن، العدالة، وتمويل المؤسسات.</td><td>يمكن أن يؤديها الأفراد؛ <mark>يوجد تباين فكري</mark>. مثل: الصحة، التعليم، الضمان الاجتماعي، الطرق، الاتصالات، الصناعة، الزراعة، التجارة.</td></tr></table>
+<p><b>الفردي:</b> المتطرفون: الخاص يقوم بها والحكومة فقط تحمي الحياة والحرية والممتلكات · المعتدلون: يُسمح للحكومة عند <mark>انعدام حافز الربح، ضخامة المشروع، اعتبارات أمنية واستراتيجية</mark>.</p>
+<p><b>الاشتراكي:</b> المتطرفون: الدولة تؤدي جميع الخدمات دون القطاع الخاص · المعتدلون: الدولة تقوم بها ويُسمح للأفراد ببعضها <mark>تحت إشراف الدولة</mark>.</p></div></details>
+
+<details class="w"><summary>22. فرّق بين الدولة والسلطة والحكومة والنظام السياسي، واذكر خصائص السلطة. <span class="star">★★</span><span class="tag">Show answer</span></summary><div class="ans">
+<ul><li><b>الدولة:</b> كيان سياسي (شعب + إقليم + حكومة + سيادة).</li>
+<li><b>السلطة:</b> القوة الطبيعية والحق الشرعي في التصرف وإصدار الأوامر. خصائصها: <mark>ظاهرة اجتماعية لا سياسية فقط، تعتمد على القوانين، هرمية، تمارس من خلال مؤسسات، مفهوم معنوي</mark>.</li>
+<li><b>الحكومة:</b> الأداة التي تمارس السلطة وتفرض النظام = <mark>السلطات الثلاث</mark>.</li>
+<li><b>النظام السياسي:</b> نموذج الحكم (شكل الحكومة، انتقال السلطة، وظائفها) = <mark>السلطات الثلاث + مؤسسات المجتمع المدني</mark>.</li></ul></div></details>
+
+<details class="w"><summary>23. اذكر معايير تصنيف الحكومات، واشرح تصنيف أرسطو العددي. <span class="star">★★★</span><span class="tag">Show answer</span></summary><div class="ans">
+<ol><li>الشكل: ملكية / جمهورية.</li><li>القانونية: قانونية / استبدادية.</li><li>مدى التدخل في حياة الأفراد: ديمقراطية/ديكتاتورية، رأسمالية/اشتراكية.</li><li>تركيب المؤسسات: برلمانية / رئاسية.</li><li>العددية (أرسطو):</li></ol>
+<table><tr><th>من يحكم</th><th>للمصلحة العامة</th><th>للمصلحة الخاصة</th></tr><tr><td>فرد</td><td>ملكية</td><td>استبدادية</td></tr><tr><td>أقلية</td><td>أرستقراطية</td><td>أوليغاركية</td></tr><tr><td>أغلبية</td><td>ديمقراطية</td><td>ديماغوجية</td></tr></table></div></details>
+
+<details class="w"><summary>24. قارن بين الحكومة البرلمانية والحكومة الرئاسية. <span class="star">★★★</span><span class="tag">Show answer</span></summary><div class="ans">
+<table><tr><th>البرلمانية</th><th>الرئاسية</th></tr>
+<tr><td>تداخل سلطات</td><td>فصل سلطات</td></tr><tr><td>نوع واحد من الانتخابات</td><td>نوعان من الانتخابات</td></tr><tr><td>رئيس الوزراء رئيس الحزب الفائز بالأغلبية</td><td>لا يوجد مجلس وزراء</td></tr><tr><td>الوزراء أعضاء في البرلمان</td><td>الرئيس لا يحتاج لثقة البرلمان</td></tr><tr><td>الحكومة تحتاج ثقة البرلمان</td><td>الرئيس لا يستطيع حل البرلمان</td></tr><tr><td>الحكومة يمكنها حل البرلمان</td><td>البرلمان لا يعزل الرئيس إلا في الخيانة العظمى</td></tr></table></div></details>
+
+<details class="w"><summary>25. ما المقصود بمبدأ فصل السلطات؟ ومن صاحبه؟ وما الأفكار التي استند إليها؟ + أنواع الدساتير. <span class="star">★★★</span><span class="tag">Show answer</span></summary><div class="ans">
+<p>أبدعه الفرنسي <mark>مونتسكيو في كتابه "روح القوانين"</mark>: توزيع وظائف الدولة الثلاث (تشريع، تنفيذ، قضاء) على ثلاث سلطات، كل سلطة بوظيفة واحدة.</p>
+<p><b>أفكاره:</b> "السلطة مفسدة، ومزيد من السلطة مزيد من الفساد" · "لا يحد السلطة إلا سلطة أخرى مثلها".</p>
+<p><b>الدستور:</b> القواعد التي تحدد نظام الحكم والسلطات الثلاث وعلاقتها وحقوق وواجبات المواطنين. <b>من حيث الوضع:</b> مكتوب (وثيقة) / غير مكتوب (العرف: الممارسة أولاً). <b>من حيث التعديل:</b> جامد (صعب) / مرن (سهل).</p></div></details>
+
+<details class="w"><summary>26. اذكر وظائف السلطة التشريعية، وحالات تدخلها في الشؤون العسكرية والخارجية، ووظائف السلطة القضائية. <span class="star">★★★</span><span class="tag">Show answer</span></summary><div class="ans">
+<p><b>التشريعية:</b> (1) التشريع (مع مراعاة قيم وأعراف المجتمع). (2) التمثيل (نائب الخدمات ونائب الوطن، مشاركة المرأة). (3) المداولة (عوامل أيديولوجية، مصلحية/شخصية، حزبية). (4) الإشراف والمراقبة (خاصة المالية) بوسائل: <mark>السؤال، الاستجواب، التحقيق، المحاكمة</mark>. (5) تعديل الدستور. · المجلس الثاني غايته <mark>التمثيل والخبرة</mark>.</p>
+<p><b>تدخل التشريعية — عسكرياً:</b> تعيين كبار العسكريين، الأحلاف العسكرية، قرار الحرب، نفقات الدفاع. <b>خارجياً:</b> إقرار المساعدات، تعيين السفراء، التصديق على المعاهدات.</p>
+<p><b>القضائية:</b> (1) الفصل في النزاعات بالقانون التشريعي أو قانون المحاكم (السوابق: الاجتهاد والقياس). (2) حماية حرية الفرد من استبداد الحكومة (المحكمة الإدارية/العدل العليا). (3) <mark>المراجعة القضائية</mark>: دستورية القوانين — المحكمة الدستورية.</p></div></details>
+
+</div></div></section>
+
+<section class="band" id="plan"><div class="in">
+<h2>How to use this tonight</h2>
+<ol>
+<li>Do the 30 multiple-choice and 15 true/false questions cold. Note every one you got wrong.</li>
+<li>For the written questions, say or write your answer <b>before</b> opening the model answer. Start with the ★★★ ones.</li>
+<li>Go back to the guide for the topics you missed, then redo just those questions.</li>
+</ol>
+<p class="en">These are predictions based on what the lessons emphasise (numbered lists, comparisons, named thinkers), not leaked questions.</p>
+</div></section>
+</main>
+<footer>Mock exam from the 8 lessons of Introduction to Politics and Economic Science (31261). <a href="./" style="color:inherit">Study guide</a></footer>
+
+<script>
+{
+const M=[
+["العلوم التي تُقسم إلى طبيعية واجتماعية هي:",["العلوم غير التجريبية","العلوم التجريبية","المعرفة الدينية","المعرفة الحسية"],1,"التجريبية ← طبيعية واجتماعية.",2],
+["المنهج في العلوم الاجتماعية يسير وفق:",["نظرية ← فرضية ← أداة","فرضية ← أداة اختبار ← نظرية","أداة ← نظرية ← فرضية","تجربة مخبرية ← قانون"],1,"فرضية ← أداة اختبار ← نظرية.",2],
+["قبل الحرب العالمية الثانية كان علم السياسة:",["مستقلاً كلياً","يسمى العلوم السياسية وغير مستقل","فرعاً من الرياضيات","يسمى الاقتصاد السياسي"],1,"المرحلة الأولى.",2],
+["استقلال علم السياسة بعد 1948 كان:",["كلياً","جزئياً","معدوماً","عن العلوم الطبيعية فقط"],1,"جزئي + التخصيب.",3],
+["\"الرأي العام\" يندرج ضمن فرع:",["النظرية السياسية","المؤسسات السياسية","الأحزاب والفئات والرأي العام","العلاقات الدولية"],2,"",2],
+["\"الإدارة العامة\" تندرج ضمن فرع:",["المؤسسات السياسية","العلاقات الدولية","النظرية السياسية","الأحزاب"],0,"",2],
+["\"القانون الدولي\" يندرج ضمن فرع:",["المؤسسات السياسية","العلاقات الدولية","الرأي العام","النظرية السياسية"],1,"",1],
+["صاحب النظرة الثالثة التي تشترط الدور السياسي للمؤسسات:",["روبرت دال","ديفيد إيستون","مونتسكيو","أرسطو"],1,"",3],
+["قرار الحرب مثال على:",["تأثير السياسة في الاقتصاد","تأثير الاقتصاد في السياسة","الوظائف الأساسية","المداولة"],1,"",2],
+["الاقتصاد السياسي عند مونكرتيان:",["القوة داخل عوامل الإنتاج","سياسات الدولة لزيادة ثروتها","إشباع الحاجات الجماعية","علم المبادلة"],1,"",3],
+["الرؤية التي تؤمن بالمصطلح لأنها تعزز دور الدولة:",["الأنجلوساكسونية","الاشتراكية","الفردية","الرأسمالية"],1,"",2],
+["\"علم الاختيار\" هو تعريف الاقتصاد السياسي باعتباره:",["علم الثروة","علم المبادلة","علم التوفيق بين الغايات والوسائل","علم الإنتاج"],2,"",3],
+["في عملية الاختيار يتم تقديم:",["الكمالي على الضروري","الضروري على الكمالي","الموارد على الحاجات","الاستهلاك على الإنتاج"],1,"",2],
+["من المؤثرات الخارجية على حرية الاختيار:",["مبدأ التخصص","الدعاية والإعلان","الثورة","العرض والطلب"],1,"وتدخل السلطة (الدولة).",3],
+["التعريف الذي لا ينطبق على النظام الاشتراكي:",["علم الثروة","علم المبادلة","علم الإنتاج","علم الاختيار"],1,"لأن المبادلات تختفي أو ليست حرة.",3],
+["من خصائص السياسة (لا الاقتصاد):",["الأسعار","التكامل الوظيفي","الشرعية","العرض والطلب"],2,"",2],
+["الدولة في العصور الوسطى ودولة الفراعنة مثال على النظرية:",["الطبيعية","الدينية","العقد الاجتماعي","الماركسية"],1,"",2],
+["السلطة الحاكمة ترجع إلى السلطة الأبوية في الأسرة حسب:",["النظرية الطبيعية","نظرية القوة","الماركسية","العقد الاجتماعي"],0,"(والأنثروبولوجية تذكر السلطة الأبوية كعامل ثقافي.)",2],
+["في المرحلة المشاعية:",["توجد دولة بلا طبقات","لا ملكية ولا طبقات ولا صراع ولا دولة","يوجد صراع بين المزارعين والعبيد","تحكم البروليتاريا"],1,"",2],
+["\"القوة مع الحق أساس دائم للدولة\" هي:",["فكرة نيتشه","نقد نظرية القوة","رد على النقد","فكرة هوبز"],1,"",2],
+["روسو: الأفراد تركوا الحالة الطبيعية بسبب:",["أنها شريرة","أنها غير عملية","ظروف قاهرة","الحق الإلهي"],2,"",3],
+["سلبيات التجمع البشري الكبير:",["الحضور السياسي","اليد العاملة","العبء الاقتصادي والبطالة والضغط على الموارد","المزايا الاستراتيجية"],2,"",1],
+["مثال على دولة غير متجانسة سكانياً:",["اليابان","كوريا","لبنان","ألمانيا"],2,"وأيضاً الهند، نيجيريا، كندا.",2],
+["الدولة التي ليس لها منافذ مائية تسمى:",["دولة قومية","دولة حبيسة","دولة فاشلة","دولة رئاسية"],1,"",2],
+["الحكومة \"كبنية\" تعني:",["طريقة اتخاذ القرارات","أجهزة ومؤسسات الحكم (تشريع، تنفيذ، قضاء)","السلطة التي تمارس السيادة","السيادة الخارجية"],1,"",2],
+["العدالة من الوظائف:",["الخدمية","الأساسية","الاختيارية","التشريعية فقط"],1,"الحماية، الأمن، العدالة.",3],
+["حكم الأغلبية لمصلحتها الخاصة:",["ديمقراطية","ديماغوجية","أوليغاركية","أرستقراطية"],1,"",3],
+["الدستور الذي يصعب تعديله:",["المرن","الجامد","غير المكتوب","المؤقت"],1,"",3],
+["منع تعاطي المخدرات مثال على قانون:",["آمر","ناهٍ","منظِّم","قضائي"],1,"",3],
+["نظام يصدر فيه الحكم عن أشخاص يُختارون محلياً لزيادة الإشراك الشعبي:",["نظام القضاة","نظام المحلفين","المحكمة الدستورية","محكمة التمييز"],1,"",2]
+];
+const T=[
+["علم السياسة علم اجتماعي غير تجريبي.",0,"خطأ: علم اجتماعي تجريبي."],
+["اليونسكو 1948 اعتمدت تسمية \"علم السياسة\" بدل \"العلوم السياسية\".",1,"صح."],
+["روبرت دال يستبعد الأسرة والمدرسة من علم السياسة.",0,"خطأ: دال يشملها؛ إيستون يستبعدها إلا إذا لعبت دوراً سياسياً."],
+["بيتي فرنسي وهو صاحب تسمية الاقتصاد السياسي.",0,"خطأ: بيتي بريطاني؛ صاحب التسمية الفرنسي مونكرتيان."],
+["الرؤية الأنجلوساكسونية تهتم بالفرد وتستخدم مصطلح \"الاقتصاد\".",1,"صح."],
+["تعريف علم الثروة يجعل الاقتصاد علماً للأشخاص لا للأشياء.",0,"خطأ: للأشياء لا للأشخاص."],
+["عند هوبز أطراف العقد هم الأفراد والحاكم.",0,"خطأ: هذا لوك؛ هوبز = الأفراد فقط."],
+["ميكافيللي وهيجل ونيتشه من أنصار نظرية القوة.",1,"صح."],
+["في المرحلة الشيوعية تصبح الدولة أقوى.",0,"خطأ: يزول مبرر وجودها وتُستبدل بإدارة مشتركة."],
+["النظرية الألمانية في الأمة تركز على الجوانب الروحية.",0,"خطأ: الألمانية مادية (العرق، اللغة)؛ الفرنسية روحية."],
+["القبائل الرحل تعتبر دولاً لأن لديها أفراداً وسلطة.",0,"خطأ: ليست دولاً لفقدانها الإقليم الثابت."],
+["الوطن يضم الإقليم.",1,"صح: الإقليم عنصر مادي، والوطن مادي + معنوي."],
+["الأناركية تتفق على أهمية الدفاع الخارجي والأمن الداخلي.",0,"خطأ: هي الاستثناء الوحيد."],
+["في الحكومة الرئاسية يمكن للرئيس حل البرلمان.",0,"خطأ: الرئيس لا يستطيع حل البرلمان؛ ذلك في البرلمانية."],
+["المراجعة القضائية تقوم بها المحكمة الدستورية.",1,"صح."]
+];
+const S=n=>n?`<span class="star">${"★".repeat(n)}</span>`:"";
+const mq=document.getElementById("mq"),tq=document.getElementById("tq"),sc=document.getElementById("sc");
+let got=0,done=0;const tot=M.length+T.length;
+const upd=()=>{sc.textContent=`Score: ${got} / ${done} answered · ${tot} total`};
+const render=()=>{got=0;done=0;
+mq.innerHTML=M.map((q,i)=>`<div class="qq" data-k="m" data-i="${i}"><p>${i+1}. ${q[0]}${S(q[4])}</p><div class="opts">${q[1].map((o,j)=>`<button type="button" data-j="${j}">${o}</button>`).join("")}</div><div class="why">✔ ${q[1][q[2]]}${q[3]?" — "+q[3]:""}</div></div>`).join("");
+tq.innerHTML=T.map((q,i)=>`<div class="qq" data-k="t" data-i="${i}"><p>${i+1}. ${q[0]}</p><div class="opts tf"><button type="button" data-j="1">صح ✓</button><button type="button" data-j="0">خطأ ✗</button></div><div class="why">${q[2]}</div></div>`).join("");upd()};
+const pick=e=>{const b=e.target.closest("button");if(!b)return;const c=b.closest(".qq");if(c.classList.contains("ans"))return;const m=c.dataset.k==="m",q=(m?M:T)[+c.dataset.i],right=m?q[2]:q[1],j=+b.dataset.j;c.classList.add("ans");done++;if(j===right)got++;c.querySelectorAll("button").forEach(x=>{const v=+x.dataset.j;if(v===right)x.classList.add("ok");else if(v===j)x.classList.add("no")});upd()};
+mq.addEventListener("click",pick);tq.addEventListener("click",pick);
+document.getElementById("rs").addEventListener("click",render);
+render();
+}
+</script>
+</body>
+</html>
